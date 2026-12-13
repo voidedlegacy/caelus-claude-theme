@@ -1,0 +1,5 @@
+{
+  "name": "caelus-claude-theme",
+  "owner": { "name": "voidedlegacy" },
+  "plugins": [{ "name": "caelus-theme", "source": "./" }]
+}
